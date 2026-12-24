@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Arcadia: keep 100 people alive on Mars</title>
+<meta name="description" content="A buried Mars colony, cut open. Pull a plug and see how long 100 people last.">
+<meta name="theme-color" content="#b98a66">
+<link rel="icon" href="icon.svg">
+<link rel="preload" href="fonts/mona.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="https://amogh-code.github.io/signature.js" defer></script>
+</head>
+<body>
+<canvas id="c" data-busy role="img" aria-label="A colony buried under Mars, cut open so you can see every room, machine and person"></canvas>
+<svg id="cords" aria-hidden="true"></svg>
+<div id="pins"></div>
+<header id="say"><h1></h1><p></p><div id="acts"></div></header>
+<aside id="tally"><div class="n"><b>100</b><span>alive</span></div><div id="when"></div><div id="feel" role="status"></div></aside>
+<div id="tools"><button id="watch" class="pill dark" data-touch><svg viewBox="0 0 20 20"><path d="M6 4l10 6-10 6z"/></svg>Watch</button><button id="snd" class="round" data-touch aria-pressed="false" aria-label="Sound"><svg viewBox="0 0 20 20"><path d="M3 8v4h3l4 3V5L6 8z"/><path class="w" d="M12.5 7.5q2 2.5 0 5M15 5.500q3.500 4.500 0 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button><button id="nums" class="round" data-touch aria-label="Numbers and sources"><svg viewBox="0 0 20 20"><path d="M9 9h2v6H9zM9 5h2v2H9z"/></svg></button></div>
+<div id="floor"></div>
+<section id="deck" aria-label="Controls"></section>
+<nav id="ways" aria-label="What to try"></nav>
+<div id="cap" aria-live="polite"></div>
+<section id="end" hidden aria-label="How it ended"></section>
+<dialog id="sheet" aria-label="Numbers and sources"></dialog>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

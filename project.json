@@ -1,0 +1,57 @@
+{
+  "title": "Arcadia",
+  "words": "Mars colony",
+  "line": "Unplug one machine in a buried Mars town and see how long 100 people last.",
+  "section": "space",
+  "wow": 3,
+  "play": "play.html",
+  "what": [
+    "A whole Mars colony, cut open, with 100 people living inside it.",
+    "Pull a plug and see what kills them first. Close a loop and watch the supply ships disappear. Then run the place for 759 days, until the next ship lands.",
+    "It is a real simulation. Every breath, meal and litre of water is counted, and every atom is accounted for."
+  ],
+  "pictures": [
+    { "src": "shots/plug.jpg", "say": "No scrubber. Their own breath fills the rooms." },
+    { "src": "shots/loop.jpg", "say": "Everything 100 people need, if nothing is recycled." },
+    { "src": "shots/field.jpg", "say": "The field that feeds one person." },
+    { "src": "shots/storm.jpg", "say": "A dust storm hides the sun for months." },
+    { "src": "shots/mission.jpg", "say": "759 days. Fix what breaks, watch the food." }
+  ],
+  "use": [
+    "Pull any plug, then tap the line to guess when the first person dies.",
+    "Press Watch for the whole story in about a minute and a half.",
+    "In 759 days, send teams to broken machines, sweep the solar panels, and cut the plates before the food runs low."
+  ],
+  "built": [
+    "Every half hour, the colony works out who breathes, eats and drinks what, for each person and each bed of plants.",
+    "Food, leaves, waste and body fat are treated as one substance with a fixed recipe of atoms. So carbon, hydrogen, oxygen and nitrogen can be counted from start to finish, and the totals match.",
+    "The lines that show the future are not a guess. They are the same colony, run ahead at full speed on a second thread.",
+    "The first version of the farm grew too slowly, because leaves only spread while the lamps were on. Checking the harvest against NASA's growth chambers caught it."
+  ],
+  "stack": [
+    { "name": "Plain JavaScript", "why": "the whole colony, with no build step" },
+    { "name": "three.js", "why": "draws the rooms, people, plants and hills" },
+    { "name": "Hand-written shaders", "why": "light each room from the power its lamps really get" },
+    { "name": "Web Workers", "why": "run the future without freezing the picture" }
+  ],
+  "research": [
+    { "text": "What one astronaut breathes, eats and drinks in a day", "source": "Ewert and Stromgren, NASA, 2019", "url": "https://ntrs.nasa.gov/api/citations/20190027563/downloads/20190027563.pdf" },
+    { "text": "How much wheat, potato, soybean and lettuce grew in a sealed chamber", "source": "NASA's Contributions to Vertical Farming, 2020", "url": "https://ntrs.nasa.gov/citations/20205008832" },
+    { "text": "How dust in the sky dims the sunlight on Mars", "source": "Appelbaum and Flood, NASA, 1990", "url": "https://ntrs.nasa.gov/api/citations/19910009888/downloads/19910009888.pdf" },
+    { "text": "How the 2018 storm that covered the planet grew and faded", "source": "NASA, 2019", "url": "https://ntrs.nasa.gov/api/citations/20190027303/downloads/20190027303.pdf" },
+    { "text": "What rising carbon dioxide does to people", "source": "NASA Technical Brief OCHMO-TB-004, 2023", "url": "https://www.nasa.gov/wp-content/uploads/2023/12/ochmo-tb-004-carbon-dioxide.pdf" },
+    { "text": "Melting water out of buried ice", "source": "Hoffman and others, NASA, 2017", "url": "https://ntrs.nasa.gov/api/citations/20170000379/downloads/20170000379.pdf" }
+  ],
+  "limits": [
+    "Leaks, tank sizes, repair times and the heat held in the walls are our own estimates.",
+    "Food is one average substance, so there are no vitamins, and nobody gets bored of potatoes.",
+    "No radiation, illness or arguments.",
+    "The big dust storm always comes. On the real Mars it is about one year in four.",
+    "The hills are a real Mars skyline drawn three times taller, and the farm is drawn smaller than it is."
+  ],
+  "know": [
+    "Heat kills first. A buried town can't cool itself.",
+    "Your own breath gets you long before the oxygen runs out.",
+    "A dust storm kills with hunger, months after the sky clears."
+  ]
+}

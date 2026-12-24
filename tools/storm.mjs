@@ -1,0 +1,6 @@
+// node tools/storm.mjs : works out the "long dust" chapter once with the real engine and saves it, so dragging the knife is instant.
+import * as E from '../js/engine.js'; import { writeFileSync } from 'node:fs'; import { Worker, isMainThread, workerData, parentPort } from 'node:worker_threads'; import { stormStart, CUTS, LAST } from '../js/storm.js';
+const every = 4, one = c => { const f = E.forecast(stormStart(), LAST - 198, false, { day: c, to: .6 }); return { c, living: f.living, first: f.first && Math.round(f.first.day), n: f.path.filter((_, i) => i % every === 0).map(p => p.n), food: f.path.filter((_, i) => i % every === 0).map(p => +(p.food / 1000).toFixed(2)) }; };
+if (!isMainThread) parentPort.postMessage(workerData.map(one));
+else { const parts = [[], [], [], []]; CUTS.forEach((c, i) => parts[i % 4].push(c)); const out = (await Promise.all(parts.map(p => new Promise((ok, no) => { const w = new Worker(new URL(import.meta.url), { workerData: p }); w.once('message', ok); w.once('error', no); })))).flat().sort((a, b) => a.c - b.c);
+  if (!process.argv.includes('--check')) writeFileSync(new URL('../js/storm-runs.json', import.meta.url), JSON.stringify({ from: 199, every, runs: out })); console.log(out.map(o => o.c + ':' + o.living + (o.first ? '@' + o.first : '')).join(' ')); }
